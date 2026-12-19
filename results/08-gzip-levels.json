@@ -1,0 +1,105 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "compare": {
+      "size_saving_6_vs_1_percent": 19.174,
+      "size_saving_9_vs_6_percent": 1.173,
+      "time_6_over_1": 2.62,
+      "time_9_over_6": 3.61
+    },
+    "corpus": {
+      "bytes": 11087862,
+      "files_read": 650,
+      "sha256": "c1838bece739ab04581dcf5b238d64433970db4d599108994bb822994d853c8b",
+      "skipped_unreadable": [
+        "sitecustomize.py"
+      ],
+      "zlib_version": "1.2.11"
+    },
+    "levels": [
+      {
+        "compress_mb_per_s": 96.23,
+        "compress_seconds": 0.1152,
+        "compressed_bytes": 3143594,
+        "decompress_mb_per_s": 253.3,
+        "level": 1,
+        "ratio": 3.5271
+      },
+      {
+        "compress_mb_per_s": 94.2,
+        "compress_seconds": 0.1177,
+        "compressed_bytes": 2989499,
+        "decompress_mb_per_s": 373.99,
+        "level": 2,
+        "ratio": 3.7089
+      },
+      {
+        "compress_mb_per_s": 75.53,
+        "compress_seconds": 0.1468,
+        "compressed_bytes": 2881033,
+        "decompress_mb_per_s": 388.45,
+        "level": 3,
+        "ratio": 3.8486
+      },
+      {
+        "compress_mb_per_s": 73.99,
+        "compress_seconds": 0.1499,
+        "compressed_bytes": 2687840,
+        "decompress_mb_per_s": 385.69,
+        "level": 4,
+        "ratio": 4.1252
+      },
+      {
+        "compress_mb_per_s": 52.64,
+        "compress_seconds": 0.2106,
+        "compressed_bytes": 2580069,
+        "decompress_mb_per_s": 386.28,
+        "level": 5,
+        "ratio": 4.2975
+      },
+      {
+        "compress_mb_per_s": 36.67,
+        "compress_seconds": 0.3023,
+        "compressed_bytes": 2540843,
+        "decompress_mb_per_s": 394.52,
+        "level": 6,
+        "ratio": 4.3639
+      },
+      {
+        "compress_mb_per_s": 30.67,
+        "compress_seconds": 0.3615,
+        "compressed_bytes": 2527699,
+        "decompress_mb_per_s": 398.07,
+        "level": 7,
+        "ratio": 4.3865
+      },
+      {
+        "compress_mb_per_s": 16.71,
+        "compress_seconds": 0.6635,
+        "compressed_bytes": 2514203,
+        "decompress_mb_per_s": 392.25,
+        "level": 8,
+        "ratio": 4.4101
+      },
+      {
+        "compress_mb_per_s": 10.16,
+        "compress_seconds": 1.0918,
+        "compressed_bytes": 2511028,
+        "decompress_mb_per_s": 401.86,
+        "level": 9,
+        "ratio": 4.4157
+      }
+    ],
+    "repeat": 3
+  },
+  "seconds": 13.98,
+  "study": "08-gzip-levels"
+}

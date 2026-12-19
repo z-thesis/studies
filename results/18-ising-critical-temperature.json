@@ -1,0 +1,264 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "scipy": "1.15.3",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "binder": [
+      {
+        "L": 8,
+        "T": 2.15,
+        "binder_mean": 0.63947,
+        "binder_sd_chains": 0.003
+      },
+      {
+        "L": 8,
+        "T": 2.175,
+        "binder_mean": 0.63281,
+        "binder_sd_chains": 0.00223
+      },
+      {
+        "L": 8,
+        "T": 2.2,
+        "binder_mean": 0.63183,
+        "binder_sd_chains": 0.0024
+      },
+      {
+        "L": 8,
+        "T": 2.225,
+        "binder_mean": 0.62053,
+        "binder_sd_chains": 0.005
+      },
+      {
+        "L": 8,
+        "T": 2.25,
+        "binder_mean": 0.62265,
+        "binder_sd_chains": 0.00061
+      },
+      {
+        "L": 8,
+        "T": 2.275,
+        "binder_mean": 0.61254,
+        "binder_sd_chains": 0.00575
+      },
+      {
+        "L": 8,
+        "T": 2.3,
+        "binder_mean": 0.60135,
+        "binder_sd_chains": 0.00295
+      },
+      {
+        "L": 8,
+        "T": 2.325,
+        "binder_mean": 0.59254,
+        "binder_sd_chains": 0.00487
+      },
+      {
+        "L": 8,
+        "T": 2.35,
+        "binder_mean": 0.58825,
+        "binder_sd_chains": 0.00272
+      },
+      {
+        "L": 8,
+        "T": 2.375,
+        "binder_mean": 0.58051,
+        "binder_sd_chains": 0.00324
+      },
+      {
+        "L": 8,
+        "T": 2.4,
+        "binder_mean": 0.57137,
+        "binder_sd_chains": 0.00588
+      },
+      {
+        "L": 16,
+        "T": 2.15,
+        "binder_mean": 0.65108,
+        "binder_sd_chains": 0.00147
+      },
+      {
+        "L": 16,
+        "T": 2.175,
+        "binder_mean": 0.64414,
+        "binder_sd_chains": 0.0021
+      },
+      {
+        "L": 16,
+        "T": 2.2,
+        "binder_mean": 0.64099,
+        "binder_sd_chains": 0.0028
+      },
+      {
+        "L": 16,
+        "T": 2.225,
+        "binder_mean": 0.63073,
+        "binder_sd_chains": 0.00372
+      },
+      {
+        "L": 16,
+        "T": 2.25,
+        "binder_mean": 0.61812,
+        "binder_sd_chains": 0.00405
+      },
+      {
+        "L": 16,
+        "T": 2.275,
+        "binder_mean": 0.60927,
+        "binder_sd_chains": 0.00341
+      },
+      {
+        "L": 16,
+        "T": 2.3,
+        "binder_mean": 0.59711,
+        "binder_sd_chains": 0.00474
+      },
+      {
+        "L": 16,
+        "T": 2.325,
+        "binder_mean": 0.5769,
+        "binder_sd_chains": 0.01044
+      },
+      {
+        "L": 16,
+        "T": 2.35,
+        "binder_mean": 0.55083,
+        "binder_sd_chains": 0.008
+      },
+      {
+        "L": 16,
+        "T": 2.375,
+        "binder_mean": 0.51884,
+        "binder_sd_chains": 0.00344
+      },
+      {
+        "L": 16,
+        "T": 2.4,
+        "binder_mean": 0.5131,
+        "binder_sd_chains": 0.00432
+      },
+      {
+        "L": 32,
+        "T": 2.15,
+        "binder_mean": 0.66032,
+        "binder_sd_chains": 0.00085
+      },
+      {
+        "L": 32,
+        "T": 2.175,
+        "binder_mean": 0.65759,
+        "binder_sd_chains": 0.00041
+      },
+      {
+        "L": 32,
+        "T": 2.2,
+        "binder_mean": 0.65255,
+        "binder_sd_chains": 0.00092
+      },
+      {
+        "L": 32,
+        "T": 2.225,
+        "binder_mean": 0.6439,
+        "binder_sd_chains": 0.00201
+      },
+      {
+        "L": 32,
+        "T": 2.25,
+        "binder_mean": 0.63006,
+        "binder_sd_chains": 0.0013
+      },
+      {
+        "L": 32,
+        "T": 2.275,
+        "binder_mean": 0.6028,
+        "binder_sd_chains": 0.00648
+      },
+      {
+        "L": 32,
+        "T": 2.3,
+        "binder_mean": 0.56372,
+        "binder_sd_chains": 0.01044
+      },
+      {
+        "L": 32,
+        "T": 2.325,
+        "binder_mean": 0.52768,
+        "binder_sd_chains": 0.00537
+      },
+      {
+        "L": 32,
+        "T": 2.35,
+        "binder_mean": 0.45597,
+        "binder_sd_chains": 0.01568
+      },
+      {
+        "L": 32,
+        "T": 2.375,
+        "binder_mean": 0.39543,
+        "binder_sd_chains": 0.01488
+      },
+      {
+        "L": 32,
+        "T": 2.4,
+        "binder_mean": 0.33346,
+        "binder_sd_chains": 0.00448
+      }
+    ],
+    "chains": 3,
+    "crossings": [
+      {
+        "crossing_mean_curves": 2.2423,
+        "crossing_per_chain": [
+          2.2433,
+          2.2403,
+          2.2456
+        ],
+        "crossing_sd_chains": 0.0027,
+        "relative_error_vs_onsager": -0.01184,
+        "sizes": [
+          8,
+          16
+        ]
+      },
+      {
+        "crossing_mean_curves": 2.2662,
+        "crossing_per_chain": [
+          2.272,
+          2.2616,
+          2.2737
+        ],
+        "crossing_sd_chains": 0.0066,
+        "relative_error_vs_onsager": -0.00131,
+        "sizes": [
+          16,
+          32
+        ]
+      }
+    ],
+    "measured_sweeps": 2000,
+    "onsager": 2.269185,
+    "settle_sweeps": 300,
+    "temperatures": [
+      2.15,
+      2.175,
+      2.2,
+      2.225,
+      2.25,
+      2.275,
+      2.3,
+      2.325,
+      2.35,
+      2.375,
+      2.4
+    ]
+  },
+  "seconds": 23.41,
+  "study": "18-ising-critical-temperature"
+}

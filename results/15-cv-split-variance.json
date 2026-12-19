@@ -1,0 +1,68 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "sklearn": "1.7.2",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "rows": [
+      {
+        "dataset": "iris",
+        "max": 0.9733,
+        "mean_of_means": 0.9559,
+        "metric": "accuracy",
+        "min": 0.9467,
+        "range_points": 2.67,
+        "samples": 150,
+        "sd_between_seeds": 0.0042,
+        "seeds": 200,
+        "typical_single_run_se": 0.017
+      },
+      {
+        "dataset": "wine",
+        "max": 0.9944,
+        "mean_of_means": 0.9817,
+        "metric": "accuracy",
+        "min": 0.9611,
+        "range_points": 3.33,
+        "samples": 178,
+        "sd_between_seeds": 0.0065,
+        "seeds": 200,
+        "typical_single_run_se": 0.007
+      },
+      {
+        "dataset": "breast_cancer",
+        "max": 0.9859,
+        "mean_of_means": 0.9773,
+        "metric": "accuracy",
+        "min": 0.9649,
+        "range_points": 2.11,
+        "samples": 569,
+        "sd_between_seeds": 0.0036,
+        "seeds": 200,
+        "typical_single_run_se": 0.0059
+      },
+      {
+        "dataset": "diabetes",
+        "max": 0.5025,
+        "mean_of_means": 0.4833,
+        "metric": "r2",
+        "min": 0.4525,
+        "range_points": 5.0,
+        "samples": 442,
+        "sd_between_seeds": 0.0083,
+        "seeds": 200,
+        "typical_single_run_se": 0.0317
+      }
+    ],
+    "seeds": "0 to 199 for the fold shuffling"
+  },
+  "seconds": 18.46,
+  "study": "15-cv-split-variance"
+}

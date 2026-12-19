@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "sklearn": "1.7.2",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "cv_repeats": 5,
+    "rows": [
+      {
+        "dataset": "breast_cancer",
+        "difference_sd_points": 1.13,
+        "features": 30,
+        "folds": 25,
+        "folds_boosting_better": 15,
+        "folds_forest_better": 4,
+        "folds_tied": 6,
+        "forest_minus_boosting_points": -0.7,
+        "mean": {
+          "hist_gradient_boosting": 0.9684,
+          "linear": 0.98,
+          "random_forest": 0.9613
+        },
+        "metric": "accuracy",
+        "samples": 569
+      },
+      {
+        "dataset": "wine",
+        "difference_sd_points": 2.14,
+        "features": 13,
+        "folds": 25,
+        "folds_boosting_better": 2,
+        "folds_forest_better": 9,
+        "folds_tied": 14,
+        "forest_minus_boosting_points": 1.02,
+        "mean": {
+          "hist_gradient_boosting": 0.9683,
+          "linear": 0.9764,
+          "random_forest": 0.9785
+        },
+        "metric": "accuracy",
+        "samples": 178
+      },
+      {
+        "dataset": "iris",
+        "difference_sd_points": 1.69,
+        "features": 4,
+        "folds": 25,
+        "folds_boosting_better": 0,
+        "folds_forest_better": 11,
+        "folds_tied": 14,
+        "forest_minus_boosting_points": 1.47,
+        "mean": {
+          "hist_gradient_boosting": 0.9373,
+          "linear": 0.9587,
+          "random_forest": 0.952
+        },
+        "metric": "accuracy",
+        "samples": 150
+      },
+      {
+        "dataset": "digits",
+        "difference_sd_points": 0.72,
+        "features": 64,
+        "folds": 25,
+        "folds_boosting_better": 4,
+        "folds_forest_better": 15,
+        "folds_tied": 6,
+        "forest_minus_boosting_points": 0.4,
+        "mean": {
+          "hist_gradient_boosting": 0.9717,
+          "linear": 0.9694,
+          "random_forest": 0.9757
+        },
+        "metric": "accuracy",
+        "samples": 1797
+      },
+      {
+        "dataset": "diabetes",
+        "difference_sd_points": 3.82,
+        "features": 10,
+        "folds": 25,
+        "folds_boosting_better": 5,
+        "folds_forest_better": 20,
+        "folds_tied": 0,
+        "forest_minus_boosting_points": 3.77,
+        "mean": {
+          "hist_gradient_boosting": 0.3894,
+          "linear": 0.4829,
+          "random_forest": 0.4272
+        },
+        "metric": "r2",
+        "samples": 442
+      }
+    ],
+    "trees": 500
+  },
+  "seconds": 207.85,
+  "study": "14-forest-vs-boosting"
+}

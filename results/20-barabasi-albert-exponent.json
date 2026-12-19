@@ -1,0 +1,78 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "networkx": "3.4.2",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "scipy": "1.15.3",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "m": 3,
+    "nodes": 100000,
+    "rows": [
+      {
+        "alpha": 2.8566,
+        "alpha_at_k_min_3": 2.6535,
+        "k_min": 9,
+        "ks_distance": 0.0054,
+        "max_degree": 724,
+        "mean_degree": 5.9998,
+        "seed": 1,
+        "tail_nodes": 13310
+      },
+      {
+        "alpha": 2.8816,
+        "alpha_at_k_min_3": 2.6523,
+        "k_min": 10,
+        "ks_distance": 0.00752,
+        "max_degree": 901,
+        "mean_degree": 5.9998,
+        "seed": 2,
+        "tail_nodes": 10999
+      },
+      {
+        "alpha": 2.8646,
+        "alpha_at_k_min_3": 2.6521,
+        "k_min": 9,
+        "ks_distance": 0.00495,
+        "max_degree": 827,
+        "mean_degree": 5.9998,
+        "seed": 3,
+        "tail_nodes": 13341
+      },
+      {
+        "alpha": 2.857,
+        "alpha_at_k_min_3": 2.6524,
+        "k_min": 9,
+        "ks_distance": 0.00506,
+        "max_degree": 772,
+        "mean_degree": 5.9998,
+        "seed": 4,
+        "tail_nodes": 13328
+      },
+      {
+        "alpha": 2.8905,
+        "alpha_at_k_min_3": 2.6535,
+        "k_min": 11,
+        "ks_distance": 0.00558,
+        "max_degree": 961,
+        "mean_degree": 5.9998,
+        "seed": 5,
+        "tail_nodes": 9160
+      }
+    ],
+    "summary": {
+      "alpha_max": 2.8905,
+      "alpha_mean": 2.8701,
+      "alpha_min": 2.8566,
+      "alpha_sd": 0.0153
+    }
+  },
+  "seconds": 5.64,
+  "study": "20-barabasi-albert-exponent"
+}

@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "scipy": "1.15.3",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "alpha": 0.05,
+    "rows": [
+      {
+        "false_positive_rate": 0.05135,
+        "looks": 1,
+        "schedule": "once_at_100",
+        "wilson_95": [
+          0.04838,
+          0.0545
+        ]
+      },
+      {
+        "false_positive_rate": 0.19295,
+        "looks": 10,
+        "schedule": "every_10",
+        "wilson_95": [
+          0.18754,
+          0.19848
+        ]
+      },
+      {
+        "false_positive_rate": 0.22525,
+        "looks": 19,
+        "schedule": "every_5_from_10",
+        "wilson_95": [
+          0.21951,
+          0.23109
+        ]
+      }
+    ],
+    "seed": 10,
+    "sims": 20000
+  },
+  "seconds": 0.55,
+  "study": "10-optional-stopping"
+}

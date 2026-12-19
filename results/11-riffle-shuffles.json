@@ -1,0 +1,80 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "cards": 52,
+    "distances": [
+      {
+        "shuffles": 1,
+        "total_variation": 1.0
+      },
+      {
+        "shuffles": 2,
+        "total_variation": 1.0
+      },
+      {
+        "shuffles": 3,
+        "total_variation": 1.0
+      },
+      {
+        "shuffles": 4,
+        "total_variation": 1.0
+      },
+      {
+        "shuffles": 5,
+        "total_variation": 0.923733
+      },
+      {
+        "shuffles": 6,
+        "total_variation": 0.61355
+      },
+      {
+        "shuffles": 7,
+        "total_variation": 0.334061
+      },
+      {
+        "shuffles": 8,
+        "total_variation": 0.167159
+      },
+      {
+        "shuffles": 9,
+        "total_variation": 0.08542
+      },
+      {
+        "shuffles": 10,
+        "total_variation": 0.042946
+      },
+      {
+        "shuffles": 11,
+        "total_variation": 0.021502
+      },
+      {
+        "shuffles": 12,
+        "total_variation": 0.010755
+      }
+    ],
+    "first_k_below": {
+      "0.05": 10,
+      "0.1": 9,
+      "0.25": 8,
+      "0.5": 7
+    },
+    "simulation_check": {
+      "decks": 50000,
+      "mean_rising_exact": 24.7104,
+      "mean_rising_observed": 24.7113,
+      "seed": 11,
+      "shuffles": 7,
+      "tv_observed_vs_exact_rising_distribution": 0.00572
+    }
+  },
+  "seconds": 6.63,
+  "study": "11-riffle-shuffles"
+}

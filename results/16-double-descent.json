@@ -1,0 +1,172 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "inputs": 20,
+    "noise_sd": 0.1,
+    "null_model_median_test_mse": 0.39875,
+    "peak_features": 100,
+    "peak_median_test_mse": 8.91515,
+    "ridge_lambda_per_point": 0.01,
+    "ridge_peak_features": 10,
+    "rows": [
+      {
+        "features": 10,
+        "features_over_samples": 0.1,
+        "mean_test_mse": 0.32212,
+        "median_test_mse": 0.32139,
+        "q90_test_mse": 0.39913,
+        "ridge_median_test_mse": 0.31857
+      },
+      {
+        "features": 20,
+        "features_over_samples": 0.2,
+        "mean_test_mse": 0.23977,
+        "median_test_mse": 0.25355,
+        "q90_test_mse": 0.29862,
+        "ridge_median_test_mse": 0.24227
+      },
+      {
+        "features": 40,
+        "features_over_samples": 0.4,
+        "mean_test_mse": 0.18462,
+        "median_test_mse": 0.18697,
+        "q90_test_mse": 0.23978,
+        "ridge_median_test_mse": 0.16708
+      },
+      {
+        "features": 60,
+        "features_over_samples": 0.6,
+        "mean_test_mse": 0.21031,
+        "median_test_mse": 0.20445,
+        "q90_test_mse": 0.27345,
+        "ridge_median_test_mse": 0.14339
+      },
+      {
+        "features": 80,
+        "features_over_samples": 0.8,
+        "mean_test_mse": 0.37508,
+        "median_test_mse": 0.32711,
+        "q90_test_mse": 0.60732,
+        "ridge_median_test_mse": 0.13023
+      },
+      {
+        "features": 90,
+        "features_over_samples": 0.9,
+        "mean_test_mse": 0.71688,
+        "median_test_mse": 0.65293,
+        "q90_test_mse": 1.21864,
+        "ridge_median_test_mse": 0.12589
+      },
+      {
+        "features": 95,
+        "features_over_samples": 0.95,
+        "mean_test_mse": 1.26133,
+        "median_test_mse": 0.95023,
+        "q90_test_mse": 2.23863,
+        "ridge_median_test_mse": 0.12137
+      },
+      {
+        "features": 100,
+        "features_over_samples": 1.0,
+        "mean_test_mse": 772.80867,
+        "median_test_mse": 8.91515,
+        "q90_test_mse": 149.61657,
+        "ridge_median_test_mse": 0.11811
+      },
+      {
+        "features": 105,
+        "features_over_samples": 1.05,
+        "mean_test_mse": 1.62604,
+        "median_test_mse": 1.24827,
+        "q90_test_mse": 3.42118,
+        "ridge_median_test_mse": 0.11656
+      },
+      {
+        "features": 110,
+        "features_over_samples": 1.1,
+        "mean_test_mse": 0.73127,
+        "median_test_mse": 0.62623,
+        "q90_test_mse": 1.19692,
+        "ridge_median_test_mse": 0.11528
+      },
+      {
+        "features": 120,
+        "features_over_samples": 1.2,
+        "mean_test_mse": 0.39146,
+        "median_test_mse": 0.34502,
+        "q90_test_mse": 0.58219,
+        "ridge_median_test_mse": 0.1109
+      },
+      {
+        "features": 140,
+        "features_over_samples": 1.4,
+        "mean_test_mse": 0.21073,
+        "median_test_mse": 0.18376,
+        "q90_test_mse": 0.33377,
+        "ridge_median_test_mse": 0.10506
+      },
+      {
+        "features": 160,
+        "features_over_samples": 1.6,
+        "mean_test_mse": 0.15423,
+        "median_test_mse": 0.13572,
+        "q90_test_mse": 0.21974,
+        "ridge_median_test_mse": 0.09826
+      },
+      {
+        "features": 200,
+        "features_over_samples": 2.0,
+        "mean_test_mse": 0.11537,
+        "median_test_mse": 0.11159,
+        "q90_test_mse": 0.17344,
+        "ridge_median_test_mse": 0.08774
+      },
+      {
+        "features": 300,
+        "features_over_samples": 3.0,
+        "mean_test_mse": 0.0843,
+        "median_test_mse": 0.078,
+        "q90_test_mse": 0.11716,
+        "ridge_median_test_mse": 0.07194
+      },
+      {
+        "features": 500,
+        "features_over_samples": 5.0,
+        "mean_test_mse": 0.06933,
+        "median_test_mse": 0.06902,
+        "q90_test_mse": 0.09959,
+        "ridge_median_test_mse": 0.06589
+      },
+      {
+        "features": 1000,
+        "features_over_samples": 10.0,
+        "mean_test_mse": 0.0612,
+        "median_test_mse": 0.05766,
+        "q90_test_mse": 0.08841,
+        "ridge_median_test_mse": 0.0566
+      },
+      {
+        "features": 2000,
+        "features_over_samples": 20.0,
+        "mean_test_mse": 0.05743,
+        "median_test_mse": 0.05403,
+        "q90_test_mse": 0.0829,
+        "ridge_median_test_mse": 0.05369
+      }
+    ],
+    "seeds": 50,
+    "test": 2000,
+    "train": 100
+  },
+  "seconds": 17.12,
+  "study": "16-double-descent"
+}
