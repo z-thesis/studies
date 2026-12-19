@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "abs_error_vs_fsum": {
+      "builtin_sum_array": 8.149072527885437e-10,
+      "builtin_sum_list": 8.149072527885437e-10,
+      "for_loop": 8.149072527885437e-10,
+      "math_fsum_list": 0.0,
+      "numpy_sum_array": 0.0,
+      "numpy_sum_list": 0.0
+    },
+    "ms": {
+      "builtin_sum_array": 71.9537,
+      "builtin_sum_list": 4.7957,
+      "for_loop": 19.9601,
+      "math_fsum_list": 14.4716,
+      "numpy_sum_array": 0.6045,
+      "numpy_sum_list": 32.4603
+    },
+    "n": 1000000,
+    "numpy_array_speedup_over": {
+      "builtin_sum_array": 119.0,
+      "builtin_sum_list": 7.9,
+      "for_loop": 33.0,
+      "math_fsum_list": 23.9,
+      "numpy_sum_list": 53.7
+    },
+    "repeat": 9,
+    "seed": 5
+  },
+  "seconds": 1.53,
+  "study": "05-numpy-vs-loop-sum"
+}

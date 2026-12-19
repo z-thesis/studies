@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "file_system": "ext4",
+    "rows_per_run": 5000,
+    "runs": 3,
+    "settings": [
+      {
+        "journal_mode": "DELETE",
+        "one_transaction": false,
+        "rows_per_second_median": 317.1,
+        "rows_per_second_runs": [
+          314.1,
+          318.4,
+          317.1
+        ],
+        "speedup_over_default": 1.0,
+        "synchronous": "FULL"
+      },
+      {
+        "journal_mode": "DELETE",
+        "one_transaction": false,
+        "rows_per_second_median": 379.8,
+        "rows_per_second_runs": [
+          372.5,
+          379.8,
+          390.7
+        ],
+        "speedup_over_default": 1.2,
+        "synchronous": "NORMAL"
+      },
+      {
+        "journal_mode": "WAL",
+        "one_transaction": false,
+        "rows_per_second_median": 1041.6,
+        "rows_per_second_runs": [
+          1041.6,
+          1042.0,
+          1033.4
+        ],
+        "speedup_over_default": 3.28,
+        "synchronous": "FULL"
+      },
+      {
+        "journal_mode": "WAL",
+        "one_transaction": false,
+        "rows_per_second_median": 40579.7,
+        "rows_per_second_runs": [
+          40579.7,
+          40725.9,
+          40539.5
+        ],
+        "speedup_over_default": 127.97,
+        "synchronous": "NORMAL"
+      },
+      {
+        "journal_mode": "DELETE",
+        "one_transaction": true,
+        "rows_per_second_median": 491956.2,
+        "rows_per_second_runs": [
+          491956.2,
+          481881.1,
+          508629.8
+        ],
+        "speedup_over_default": 1551.42,
+        "synchronous": "FULL"
+      }
+    ],
+    "sqlite_version": "3.37.2"
+  },
+  "seconds": 101.75,
+  "study": "07-sqlite-wal-inserts"
+}

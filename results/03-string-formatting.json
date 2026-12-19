@@ -1,0 +1,37 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "cases": {
+      "mixed": {
+        "concatenation_ns": 442.41,
+        "concatenation_over_f_string": 1.448,
+        "f_string_ns": 305.63,
+        "percent_ns": 292.97,
+        "percent_over_f_string": 0.959,
+        "str_format_ns": 352.19,
+        "str_format_over_f_string": 1.152
+      },
+      "plain": {
+        "concatenation_ns": 158.49,
+        "concatenation_over_f_string": 1.746,
+        "f_string_ns": 90.76,
+        "percent_ns": 138.72,
+        "percent_over_f_string": 1.528,
+        "str_format_ns": 176.4,
+        "str_format_over_f_string": 1.944
+      }
+    },
+    "number": 200000,
+    "repeat": 9
+  },
+  "seconds": 3.53,
+  "study": "03-string-formatting"
+}

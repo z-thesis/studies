@@ -1,0 +1,69 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "distribution": "uniform [0, 1) float32",
+    "rows": [
+      {
+        "exact": 49989.12527215481,
+        "float32_epsilon": 1.1920928955078125e-07,
+        "n": 100000,
+        "relative_error": {
+          "kahan_float32": 5.444280262211962e-09,
+          "numpy_float64_accumulator": 0.0,
+          "numpy_pairwise_float32": 8.358627572088983e-08,
+          "sequential_float32": 1.2557162076010579e-06
+        },
+        "sums": {
+          "kahan_float32": 49989.125,
+          "numpy_float64_accumulator": 49989.12527215481,
+          "numpy_pairwise_float32": 49989.12109375,
+          "sequential_float32": 49989.0625
+        }
+      },
+      {
+        "exact": 500189.0066179037,
+        "float32_epsilon": 1.1920928955078125e-07,
+        "n": 1000000,
+        "relative_error": {
+          "kahan_float32": 1.3230805999035207e-08,
+          "numpy_float64_accumulator": 0.0,
+          "numpy_pairwise_float32": 2.0065995529982337e-07,
+          "sequential_float32": 1.31692860281564e-05
+        },
+        "sums": {
+          "kahan_float32": 500189.0,
+          "numpy_float64_accumulator": 500189.0066179037,
+          "numpy_pairwise_float32": 500188.90625,
+          "sequential_float32": 500195.59375
+        }
+      },
+      {
+        "exact": 4999457.408924341,
+        "float32_epsilon": 1.1920928955078125e-07,
+        "n": 10000000,
+        "relative_error": {
+          "numpy_float64_accumulator": 0.0,
+          "numpy_pairwise_float32": 2.8181545035002496e-07,
+          "sequential_float32": 6.0124739761203794e-05
+        },
+        "sums": {
+          "numpy_float64_accumulator": 4999457.408924341,
+          "numpy_pairwise_float32": 4999456.0,
+          "sequential_float32": 4999758.0
+        }
+      }
+    ],
+    "seed": 6
+  },
+  "seconds": 1.0,
+  "study": "06-float32-summation-error"
+}

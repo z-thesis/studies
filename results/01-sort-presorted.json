@@ -1,0 +1,52 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "repeats": 15,
+    "rows": [
+      {
+        "n": 10000,
+        "reversed_ms_median": 0.0336,
+        "reversed_ms_min": 0.0333,
+        "shuffled_ms_median": 1.0051,
+        "shuffled_ms_min": 0.9836,
+        "shuffled_over_reversed": 29.91,
+        "shuffled_over_sorted": 37.64,
+        "sorted_ms_median": 0.0267,
+        "sorted_ms_min": 0.0266
+      },
+      {
+        "n": 100000,
+        "reversed_ms_median": 1.2269,
+        "reversed_ms_min": 1.1222,
+        "shuffled_ms_median": 14.6425,
+        "shuffled_ms_min": 14.3161,
+        "shuffled_over_reversed": 11.93,
+        "shuffled_over_sorted": 14.08,
+        "sorted_ms_median": 1.0403,
+        "sorted_ms_min": 0.9607
+      },
+      {
+        "n": 1000000,
+        "reversed_ms_median": 26.4651,
+        "reversed_ms_min": 26.1739,
+        "shuffled_ms_median": 244.4496,
+        "shuffled_ms_min": 240.1145,
+        "shuffled_over_reversed": 9.24,
+        "shuffled_over_sorted": 10.09,
+        "sorted_ms_median": 24.2163,
+        "sorted_ms_min": 23.9704
+      }
+    ],
+    "seed": 1
+  },
+  "seconds": 6.33,
+  "study": "01-sort-presorted"
+}

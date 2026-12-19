@@ -1,0 +1,148 @@
+{
+  "environment": {
+    "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "cpu_count": 4,
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.10.12",
+    "system": "Linux"
+  },
+  "quick": false,
+  "results": {
+    "number": 200,
+    "queries": 1000,
+    "repeat": 9,
+    "rows": [
+      {
+        "empty_loop_ns": 6.09,
+        "list_net_ns": 29.28,
+        "list_ns": 35.38,
+        "n": 1,
+        "set_faster": false,
+        "set_net_ns": 30.21,
+        "set_ns": 36.31
+      },
+      {
+        "empty_loop_ns": 6.12,
+        "list_net_ns": 31.37,
+        "list_ns": 37.49,
+        "n": 2,
+        "set_faster": false,
+        "set_net_ns": 31.93,
+        "set_ns": 38.05
+      },
+      {
+        "empty_loop_ns": 6.14,
+        "list_net_ns": 34.25,
+        "list_ns": 40.39,
+        "n": 3,
+        "set_faster": true,
+        "set_net_ns": 32.28,
+        "set_ns": 38.42
+      },
+      {
+        "empty_loop_ns": 6.19,
+        "list_net_ns": 37.34,
+        "list_ns": 43.53,
+        "n": 4,
+        "set_faster": true,
+        "set_net_ns": 32.46,
+        "set_ns": 38.65
+      },
+      {
+        "empty_loop_ns": 6.11,
+        "list_net_ns": 42.96,
+        "list_ns": 49.06,
+        "n": 6,
+        "set_faster": true,
+        "set_net_ns": 32.19,
+        "set_ns": 38.29
+      },
+      {
+        "empty_loop_ns": 6.14,
+        "list_net_ns": 49.38,
+        "list_ns": 55.53,
+        "n": 8,
+        "set_faster": true,
+        "set_net_ns": 32.03,
+        "set_ns": 38.17
+      },
+      {
+        "empty_loop_ns": 6.12,
+        "list_net_ns": 62.35,
+        "list_ns": 68.47,
+        "n": 12,
+        "set_faster": true,
+        "set_net_ns": 32.2,
+        "set_ns": 38.32
+      },
+      {
+        "empty_loop_ns": 6.14,
+        "list_net_ns": 75.38,
+        "list_ns": 81.52,
+        "n": 16,
+        "set_faster": true,
+        "set_net_ns": 33.67,
+        "set_ns": 39.81
+      },
+      {
+        "empty_loop_ns": 6.37,
+        "list_net_ns": 102.08,
+        "list_ns": 108.46,
+        "n": 24,
+        "set_faster": true,
+        "set_net_ns": 32.12,
+        "set_ns": 38.5
+      },
+      {
+        "empty_loop_ns": 6.12,
+        "list_net_ns": 125.96,
+        "list_ns": 132.08,
+        "n": 32,
+        "set_faster": true,
+        "set_net_ns": 32.76,
+        "set_ns": 38.88
+      },
+      {
+        "empty_loop_ns": 6.11,
+        "list_net_ns": 227.53,
+        "list_ns": 233.64,
+        "n": 64,
+        "set_faster": true,
+        "set_net_ns": 34.99,
+        "set_ns": 41.1
+      },
+      {
+        "empty_loop_ns": 6.11,
+        "list_net_ns": 437.39,
+        "list_ns": 443.5,
+        "n": 128,
+        "set_faster": true,
+        "set_net_ns": 33.32,
+        "set_ns": 39.43
+      },
+      {
+        "empty_loop_ns": 6.13,
+        "list_net_ns": 865.78,
+        "list_ns": 871.92,
+        "n": 256,
+        "set_faster": true,
+        "set_net_ns": 36.74,
+        "set_ns": 42.88
+      },
+      {
+        "empty_loop_ns": 6.33,
+        "list_net_ns": 3427.92,
+        "list_ns": 3434.25,
+        "n": 1024,
+        "set_faster": true,
+        "set_net_ns": 39.13,
+        "set_ns": 45.46
+      }
+    ],
+    "seed": 2,
+    "set_faster_from_n": 3
+  },
+  "seconds": 11.32,
+  "study": "02-set-vs-list-lookup"
+}
